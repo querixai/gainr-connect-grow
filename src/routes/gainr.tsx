@@ -71,17 +71,6 @@ function GainrPage() {
             FREE TO JOIN
         </a>
         </header>
-      {/* <header className="flex items-center justify-between px-[6%] py-[22px]">
-        <img
-            src={GainrLogo}
-            alt="Gainr Logo"
-            className="absolute left-1/2 h-auto w-[75px] -translate-x-1/2 object-contain sm:static sm:w-[90px] sm:translate-x-0 lg:w-[105px]"
-        />
-         <a
-          href="https://gainr.in" className="rounded-full bg-[#e8f6ed] px-[13px] py-[7px] text-[13px] font-bold text-[#16834a]">
-          FREE TO JOIN
-        </a>
-      </header> */}
       <div className="mx-[6%] flex items-center gap-[15px] rounded-2xl border border-[#ccebd7] bg-[#f1fbf4] px-5 py-[18px]">
         <div className="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full bg-[#d9f4e2] text-[#16834a]">
           <Check size={25} strokeWidth={3} />
