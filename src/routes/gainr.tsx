@@ -61,7 +61,17 @@ const features: Feature[] = [
 function GainrPage() {
   return (
     <main className="mx-auto my-7 w-full max-w-[900px] overflow-hidden bg-white text-[#17243a] shadow-[0_12px_40px_#1e293b18]">
-      <header className="flex items-center justify-between px-[6%] py-[22px]">
+        <header className="relative flex items-center justify-between px-[6%] py-[22px]">
+        <img
+            src={GainrLogo}
+            alt="Gainr Logo"
+            className="absolute left-1/2 h-auto w-[115px] -translate-x-1/2 object-contain sm:static sm:w-[90px] sm:translate-x-0 lg:w-[105px]"/>
+        <a href="https://gainr.in"
+            className="ml-auto hidden rounded-full bg-[#e8f6ed] px-[13px] py-[7px] text-[13px] font-bold text-[#16834a] sm:inline-flex">
+            FREE TO JOIN
+        </a>
+        </header>
+      {/* <header className="flex items-center justify-between px-[6%] py-[22px]">
         <img
             src={GainrLogo}
             alt="Gainr Logo"
@@ -71,7 +81,7 @@ function GainrPage() {
           href="https://gainr.in" className="rounded-full bg-[#e8f6ed] px-[13px] py-[7px] text-[13px] font-bold text-[#16834a]">
           FREE TO JOIN
         </a>
-      </header>
+      </header> */}
       <div className="mx-[6%] flex items-center gap-[15px] rounded-2xl border border-[#ccebd7] bg-[#f1fbf4] px-5 py-[18px]">
         <div className="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full bg-[#d9f4e2] text-[#16834a]">
           <Check size={25} strokeWidth={3} />
@@ -86,7 +96,7 @@ function GainrPage() {
         </div>
       </div>
       <section className="bg-gradient-to-b from-[#f4f8ff] to-white px-[8%] py-12 text-center">
-        <span className="text-xs font-extrabold uppercase tracking-[2px] text-[#2463b5]">
+        <span className="text-base font-extrabold uppercase tracking-[2px] text-[#2463b5]">
           Welcome to Gainr
         </span>
         <h2 className="my-3 text-[clamp(32px,5vw,48px)] font-bold leading-[1.12] tracking-[-1.5px] text-[#173b72]">
