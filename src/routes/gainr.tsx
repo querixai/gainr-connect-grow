@@ -1,4 +1,3 @@
-
 import { createFileRoute } from "@tanstack/react-router";
 import {
   Check,
@@ -9,10 +8,10 @@ import GainrLogo from "../assets/gainr-logo.png";
 export const Route = createFileRoute("/gainr")({
   head: () => ({
     meta: [
-      { title: "Gainr | Local Marketplace" },
+      { title: "Earn Up to ₹25,000/Month | Freelance Sales Executive Opportunities – Gainr" },
       {
         name: "description",
-        content: "Discover local opportunities with Gainr.",
+        content: "Are you a sales executive looking for an additional income opportunity? Join Gainr, explore flexible earning opportunities and register your interest today.",
       },
     ],
   }),

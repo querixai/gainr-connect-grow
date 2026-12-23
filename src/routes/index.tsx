@@ -37,20 +37,20 @@ import iconAsset from "@/assets/gainr-icon.jpg.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Gainr | Hyperlocal Marketplace & Digital Opportunity Platform" },
+      { title: "Earn Up to ₹25,000/Month | Freelance Sales Executive Opportunities – Gainr" },
       {
         name: "description",
         content:
-          "Gainr is an AI-powered hyperlocal marketplace developed by EmpowerNet Technologies Private Limited. Discover local services, freelance opportunities, rentals, surveys and customer verification.",
+          "Are you a sales executive looking for an additional income opportunity? Join Gainr, explore flexible earning opportunities and register your interest today.",
       },
       {
         property: "og:title",
-        content: "Gainr | Hyperlocal Marketplace & Digital Opportunity Platform",
+        content: "Earn Up to ₹25,000/Month | Freelance Sales Executive Opportunities – Gainr",
       },
       {
         property: "og:description",
         content:
-          "Gainr is an AI-powered hyperlocal marketplace developed by EmpowerNet Technologies Private Limited. Discover local services, freelance opportunities, rentals, surveys and customer verification.",
+          "Are you a sales executive looking for an additional income opportunity? Join Gainr, explore flexible earning opportunities and register your interest today.",
       },
       { property: "og:url", content: "/" },
     ],

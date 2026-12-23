@@ -10,6 +10,7 @@ import {
 import { type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import favicon from "../assets/favicon.ico";
 
 function NotFoundComponent() {
   return (
@@ -71,38 +72,38 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Gainr | Hyperlocal Marketplace & Digital Opportunity Platform" },
+      { title: "Earn Up to ₹25,000/Month | Freelance Sales Executive Opportunities – Gainr" },
       {
         name: "description",
         content:
-          "Gainr is an AI-powered hyperlocal marketplace developed by EmpowerNet Technologies Private Limited. Discover local services, freelance opportunities, rentals, surveys and customer verification.",
+          "Are you a sales executive looking for an additional income opportunity? Join Gainr, explore flexible earning opportunities and register your interest today.",
       },
       { name: "author", content: "EmpowerNet Technologies Private Limited" },
       { property: "og:site_name", content: "Gainr" },
       {
         property: "og:title",
-        content: "Gainr | Hyperlocal Marketplace & Digital Opportunity Platform",
+        content: "Earn Up to ₹25,000/Month | Freelance Sales Executive Opportunities – Gainr",
       },
       {
         property: "og:description",
         content:
-          "Gainr is an AI-powered hyperlocal marketplace developed by EmpowerNet Technologies Private Limited. Discover local services, freelance opportunities, rentals, surveys and customer verification.",
+          "Are you a sales executive looking for an additional income opportunity? Join Gainr, explore flexible earning opportunities and register your interest today.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Gainr | Hyperlocal Marketplace & Digital Opportunity Platform",
+        content: "Earn Up to ₹25,000/Month | Freelance Sales Executive Opportunities – Gainr",
       },
       {
         name: "twitter:description",
         content:
-          "Gainr is an AI-powered hyperlocal marketplace developed by EmpowerNet Technologies Private Limited. Discover local services, freelance opportunities, rentals, surveys and customer verification.",
+          "Are you a sales executive looking for an additional income opportunity? Join Gainr, explore flexible earning opportunities and register your interest today.",
       },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: favicon, type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
